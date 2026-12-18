@@ -6,13 +6,17 @@
 <title>Cats Catch — A Cute Cat Merge Game</title>
 <meta name="description" content="Merge matching cats and watch them grow! Collect cats and decorate your own cozy Kitty Home in Cats Catch.">
 <meta property="og:title" content="Cats Catch">
-<meta property="og:description" content="Merge matching cats and watch them grow! Collect cats and decorate your own cozy Kitty Home.">
-<meta property="og:image" content="https://dngus6801.github.io/img/icon.webp">
-<link rel="alternate" hreflang="en" href="https://dngus6801.github.io/en/">
+<meta property="og:description" content="Merge matching cats and watch them grow! Collect cats and decorate your own cozy Kitty Home in Cats Catch.">
+<meta property="og:image" content="https://dngus6801.github.io/img/icon-en.webp">
 <link rel="alternate" hreflang="ko" href="https://dngus6801.github.io/">
+<link rel="alternate" hreflang="en" href="https://dngus6801.github.io/en/">
+<link rel="alternate" hreflang="ja" href="https://dngus6801.github.io/ja/">
+<link rel="alternate" hreflang="vi" href="https://dngus6801.github.io/vi/">
+<link rel="alternate" hreflang="zh-Hans" href="https://dngus6801.github.io/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://dngus6801.github.io/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://dngus6801.github.io/">
 <link rel="icon" href="../img/favicon.png">
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
-<link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{
@@ -23,7 +27,7 @@ html{scroll-behavior:smooth}
 body{font-family:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;overflow-x:hidden}
 a{color:inherit}
 
-.lang{position:absolute;top:16px;right:16px;z-index:5;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(255,255,255,.7);backdrop-filter:blur(6px);font-size:13px;font-weight:700}
+.lang{position:absolute;top:16px;right:16px;flex-wrap:wrap;justify-content:center;max-width:calc(100% - 32px);z-index:5;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(255,255,255,.7);backdrop-filter:blur(6px);font-size:13px;font-weight:700}
 .lang a{padding:5px 11px;border-radius:999px;text-decoration:none;color:var(--mute)}
 .lang a.on{background:var(--pink);color:#fff}
 /* 첫 화면 */
@@ -82,71 +86,63 @@ footer p{margin-top:14px;font-size:12px}
 @media (max-width:820px){.grid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:520px){.grid{grid-template-columns:1fr}.rail img{width:180px}.hero{padding-top:54px}}
 @media (prefers-reduced-motion:reduce){.petal,.icon{animation:none}}
+
+@media (max-width:760px){.lang{position:relative;top:0;right:0;margin:-30px auto 26px;width:max-content}}
 </style>
 </head>
 <body>
-
 <header class="hero">
-  <nav class="lang"><a href="../">한국어</a><a class="on" href="./">English</a></nav>
-  <div class="cloud c1"></div><div class="cloud c2"></div>
-  <img class="icon" src="../img/icon.webp" alt="Cats Catch app icon" width="148" height="148">
-  <h1>Cats Catch<small>냥줍 · NYANGJUP</small></h1>
-  <p class="tag">Merge matching cats and <span>watch them grow!</span><br>Collect, merge, and decorate your own cozy Kitty Home.</p>
-  <div class="stores">
-    <a class="store" href="https://apps.apple.com/app/id6839120434">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>
-      <span><i>Download on the</i><b>App Store</b></span></a>
-    <a class="store" href="https://play.google.com/store/apps/details?id=com.nyangjup.game">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#fbbc04" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.8-2.2c.9-.5.9-1.8 0-2.3z"/><path fill="#4285f4" d="M3.6 1.8c.3-.2.8-.2 1.2 0l12 6.8-3.4 3.4z"/><path fill="#ea4335" d="m13.4 12 3.4 3.4-12 6.8c-.4.2-.9.2-1.2 0z"/></svg>
-      <span><i>GET IT ON</i><b>Google Play</b></span></a>
-  </div>
+<nav class="lang"><a href="../">한국어</a><a class=on href="../en/">English</a><a href="../ja/">日本語</a><a href="../vi/">Tiếng Việt</a><a href="../zh-hans/">简体中文</a><a href="../zh-hant/">繁體中文</a></nav>
+<div class="cloud c1"></div><div class="cloud c2"></div>
+<img class="icon" src="../img/icon-en.webp" alt="Cats Catch" width="148" height="148">
+<h1>Cats Catch<small>NYANGJUP</small></h1>
+<p class="tag">Merge matching cats and <span>watch them grow!</span><br>Collect, merge, and decorate your own cozy Kitty Home.</p>
+<div class="stores">
+<a class="store" href="https://apps.apple.com/app/id6839120434"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg><span><i>Download on the</i><b>App Store</b></span></a>
+<a class="store" href="https://play.google.com/store/apps/details?id=com.nyangjup.game"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#fbbc04" d="m16.8 8.6-3.4 3.4 3.4 3.4 3.8-2.2c.9-.5.9-1.8 0-2.3z"/><path fill="#4285f4" d="M3.6 1.8c.3-.2.8-.2 1.2 0l12 6.8-3.4 3.4z"/><path fill="#ea4335" d="m13.4 12 3.4 3.4-12 6.8c-.4.2-.9.2-1.2 0z"/></svg><span><i>GET IT ON</i><b>Google Play</b></span></a>
+</div>
 </header>
-
-<section class="shots" aria-label="Screenshots">
-  <div class="rail">
-    <img src="../img/en1.webp" alt="Merge matching cats and watch them grow" loading="lazy">
-    <img src="../img/en2.webp" alt="Fur, Glass and Gem styles" loading="lazy">
-    <img src="../img/en3.webp" alt="Decorate a cozy home" loading="lazy">
-    <img src="../img/en4.webp" alt="Explore 50 dreamy areas" loading="lazy">
-    <img src="../img/en5.webp" alt="10 mini-games" loading="lazy">
-    <img src="../img/en6.webp" alt="12-cat collection" loading="lazy">
-    <img src="../img/en7.webp" alt="Cats Catch start screen" loading="lazy">
-  </div>
-  <p class="hint">← Swipe to see more →</p>
+<section class="shots" aria-label="Cats Catch">
+<div class="rail">
+<img src="../img/en1.webp" alt="Merge matching cats and watch them grow" loading="lazy">
+<img src="../img/en2.webp" alt="Fur, Glass and Gem styles" loading="lazy">
+<img src="../img/en3.webp" alt="Decorate a cozy home" loading="lazy">
+<img src="../img/en4.webp" alt="Explore 50 dreamy areas" loading="lazy">
+<img src="../img/en5.webp" alt="10 mini-games" loading="lazy">
+<img src="../img/en6.webp" alt="12-cat collection" loading="lazy">
+<img src="../img/en7.webp" alt="Start screen" loading="lazy">
+</div>
+<p class="hint">← Swipe to see more →</p>
 </section>
-
 <main class="wrap">
-  <h2>What's inside <span>🐾</span></h2>
-  <div class="grid">
-    <div class="card"><div class="e">🐱</div><h3>Merge &amp; grow</h3><p>Merge two matching cats into a bigger one! Meet all 12 kinds of cats.</p></div>
-    <div class="card"><div class="e">🏠</div><h3>Decorate Kitty Home</h3><p>Fill a cozy home with furniture and decor, then watch your cats play in it.</p></div>
-    <div class="card"><div class="e">✨</div><h3>Fur, Glass &amp; Gem</h3><p>Restyle your cats in fur, glass or gem looks and build your own collection.</p></div>
-    <div class="card"><div class="e">🗺️</div><h3>50 dreamy areas</h3><p>Start in the Cherry Blossom Forest and earn stars area by area. Endless Mode too!</p></div>
-    <div class="card"><div class="e">🎮</div><h3>10 mini-games</h3><p>Find the Cat in the Box, Kitty Fishing, Whack-a-Mouse… earn Churut in quick rounds.</p></div>
-    <div class="card"><div class="e">📖</div><h3>Cat Collection</h3><p>Every cat has its own personality. Fill your collection one cat at a time.</p></div>
-  </div>
-
-  <div class="cta">
-    <h2>Come catch some cats!</h2>
-    <p>Free to play · English, 한국어, 日本語, Tiếng Việt, 中文</p>
-    <div class="stores">
-      <a class="store" href="https://apps.apple.com/app/id6839120434"><span><i>Download on the</i><b>App Store</b></span></a>
-      <a class="store" href="https://play.google.com/store/apps/details?id=com.nyangjup.game"><span><i>GET IT ON</i><b>Google Play</b></span></a>
-    </div>
-  </div>
+<h2>What's inside <span>🐾</span></h2>
+<div class="grid">
+<div class="card"><div class="e">🐱</div><h3>Merge &amp; grow</h3><p>Merge two matching cats into a bigger one! Meet all 12 kinds of cats.</p></div>
+<div class="card"><div class="e">🏠</div><h3>Decorate Kitty Home</h3><p>Fill a cozy home with furniture and decor, then watch your cats play in it.</p></div>
+<div class="card"><div class="e">✨</div><h3>Fur, Glass &amp; Gem</h3><p>Restyle your cats in fur, glass or gem looks and build your own collection.</p></div>
+<div class="card"><div class="e">🗺️</div><h3>50 dreamy areas</h3><p>Start in the Cherry Blossom Forest and earn stars area by area. Endless Mode too!</p></div>
+<div class="card"><div class="e">🎮</div><h3>10 mini-games</h3><p>Find the Cat in the Box, Kitty Fishing, Kitty Whack-a-Mouse… earn Churut in quick rounds.</p></div>
+<div class="card"><div class="e">📖</div><h3>Cat Collection</h3><p>Every cat has its own personality. Fill your collection one cat at a time.</p></div>
+</div>
+<div class="cta">
+<h2>Come catch some cats!</h2>
+<p>Free to play · English, 한국어, 日本語, Tiếng Việt, 中文</p>
+<div class="stores">
+<a class="store" href="https://apps.apple.com/app/id6839120434"><span><i>Download on the</i><b>App Store</b></span></a>
+<a class="store" href="https://play.google.com/store/apps/details?id=com.nyangjup.game"><span><i>GET IT ON</i><b>Google Play</b></span></a>
+</div>
+</div>
 </main>
-
 <footer>
-  <a href="https://mini-seashore-bcd.notion.site/42369382272780c2aa6ecf139d0f45ba">Support &amp; Contact</a>
-  <p>© 2026 Cats Catch</p>
+<a href="https://mini-seashore-bcd.notion.site/42369382272780c2aa6ecf139d0f45ba">Support &amp; Contact</a>
+<p>© 2026 Cats Catch · Cats Catch</p>
 </footer>
-
 <script>
 const h=document.querySelector('.hero');
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-  for(let i=0;i<14;i++){const p=document.createElement('i');p.className='petal';
-    p.style.left=Math.random()*100+'%';p.style.animationDuration=(9+Math.random()*9)+'s';
-    p.style.animationDelay=(-Math.random()*15)+'s';p.style.transform='scale('+(.6+Math.random()*.7)+')';h.appendChild(p);}
+for(let i=0;i<14;i++){const p=document.createElement('i');p.className='petal';
+p.style.left=Math.random()*100+'%';p.style.animationDuration=(9+Math.random()*9)+'s';
+p.style.animationDelay=(-Math.random()*15)+'s';p.style.transform='scale('+(.6+Math.random()*.7)+')';h.appendChild(p);}
 }
 </script>
 </body>
