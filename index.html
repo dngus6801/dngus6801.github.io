@@ -8,6 +8,8 @@
 <meta property="og:title" content="냥줍 · Cats Catch">
 <meta property="og:description" content="같은 냥이끼리 합치면 쑥쑥 커져요! 고양이를 모으고 나만의 냥이네 집을 꾸며 보세요.">
 <meta property="og:image" content="https://dngus6801.github.io/img/icon.webp">
+<link rel="alternate" hreflang="en" href="https://dngus6801.github.io/en/">
+<link rel="alternate" hreflang="ko" href="https://dngus6801.github.io/">
 <link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
@@ -21,6 +23,9 @@ html{scroll-behavior:smooth}
 body{font-family:"Pretendard Variable",Pretendard,-apple-system,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;overflow-x:hidden}
 a{color:inherit}
 
+.lang{position:absolute;top:16px;right:16px;z-index:5;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(255,255,255,.7);backdrop-filter:blur(6px);font-size:13px;font-weight:700}
+.lang a{padding:5px 11px;border-radius:999px;text-decoration:none;color:var(--mute)}
+.lang a.on{background:var(--pink);color:#fff}
 /* 첫 화면 */
 .hero{position:relative;padding:72px 20px 120px;text-align:center;
   background:linear-gradient(180deg,#bfe3ff 0%,#dff0ff 38%,#ffe6ef 78%,var(--cream) 100%);overflow:hidden}
@@ -82,6 +87,7 @@ footer p{margin-top:14px;font-size:12px}
 <body>
 
 <header class="hero">
+  <nav class="lang"><a class="on" href="./">한국어</a><a href="en/">English</a></nav>
   <div class="cloud c1"></div><div class="cloud c2"></div>
   <img class="icon" src="img/icon.webp" alt="냥줍 앱 아이콘" width="148" height="148">
   <h1>냥줍<small>CATS CATCH</small></h1>
